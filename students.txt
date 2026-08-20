@@ -1,0 +1,4 @@
+STU01,Mohamed Atia,1111,,CCE112:A
+STU02,Sara Mohamed,2222,,
+STU03,Youssef Ahmed,3333,,
+STU04,Aya Mohamed,4444,,
